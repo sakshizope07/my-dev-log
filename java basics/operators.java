@@ -1,7 +1,7 @@
 public class operators {
     public static void main(String[] args) {
 
-        int a = 17;
+        int a = 17;  
         int b = 5;
 
         // Arithmetic Operators
